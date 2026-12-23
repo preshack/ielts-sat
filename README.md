@@ -1,12 +1,8 @@
-
----
-
 # 📚 IELTS & D-SAT Exam Preparation
 
-Welcome to the ultimate resource hub for IELTS and D-SAT Level 1 and Level 2 exams preparation. This repository is designed to help you master all sections of the exams, providing valuable tips, resources, and practice materials. Let's get started on your journey to acing these exams! #ielts #sat #dsat #free #exam #guides #preshak #ietls_test #IELTS
+A curated resource hub for IELTS and D-SAT (Digital SAT) Level 1 and Level 2 exam preparation. This repository collects study tips, practice sites, books, and channels to help you prepare for every section of both exams.
 
-![Exam Preparation]
-<a href="https://ibb.co/BGGzLR3"><img src="https://i.ibb.co/BGGzLR3/00103748-5ee5-4c17-8ae6-d446feb33879.jpg" alt="00103748-5ee5-4c17-8ae6-d446feb33879" border="0"></a>
+![Exam Preparation](https://i.ibb.co/BGGzLR3/00103748-5ee5-4c17-8ae6-d446feb33879.jpg)
 
 ## Table of Contents
 
@@ -17,13 +13,13 @@ Welcome to the ultimate resource hub for IELTS and D-SAT Level 1 and Level 2 exa
   - [Writing](#writing)
   - [Speaking](#speaking)
 - [D-SAT Level 1 Preparation](#d-sat-level-1-preparation)
-  - [Math](#math-level-1)
-  - [Reading](#reading-level-1)
-  - [Writing](#writing-level-1)
+  - [Math (Level 1)](#math-level-1)
+  - [Reading (Level 1)](#reading-level-1)
+  - [Writing (Level 1)](#writing-level-1)
 - [D-SAT Level 2 Preparation](#d-sat-level-2-preparation)
-  - [Math](#math-level-2)
-  - [Reading](#reading-level-2)
-  - [Writing](#writing-level-2)
+  - [Math (Level 2)](#math-level-2)
+  - [Reading (Level 2)](#reading-level-2)
+  - [Writing (Level 2)](#writing-level-2)
 - [Additional Resources](#additional-resources)
 - [Contributing](#contributing)
 - [License](#license)
@@ -36,13 +32,13 @@ This repository aims to provide you with the best study materials, tips, and tri
 
 ### Listening
 
-![IELTS Listening]
+![IELTS Listening](https://i.ibb.co/1m5JXWw/9a7ade3b-44d5-467e-8e7d-c4860baef518.jpg)
 
-<a href="https://ibb.co/1m5JXWw"><img src="https://i.ibb.co/1m5JXWw/9a7ade3b-44d5-467e-8e7d-c4860baef518.jpg" alt="9a7ade3b-44d5-467e-8e7d-c4860baef518" border="0"></a>
 - **Practice Sites:**
   - [IELTS Liz Listening Practice](https://ieltsliz.com/ielts-listening/)
   - [British Council Listening Practice](https://learnenglish.britishcouncil.org/skills/listening)
-  - [IELTSMaterial Listening Tests](https://ieltsmaterial.com/ielts-listening-tests/ [[❞]](https://ieltsmaterial.com/ielts-practice-tests/)】
+  - [IELTSMaterial Listening Tests](https://ieltsmaterial.com/ielts-listening-tests/)
+  - [IELTSMaterial Practice Tests](https://ieltsmaterial.com/ielts-practice-tests/)
 
 - **Tips and Tricks:**
   - Focus on keywords.
@@ -51,14 +47,13 @@ This repository aims to provide you with the best study materials, tips, and tri
 
 ### Reading
 
-![IELTS Reading]
-
-<a href="https://ibb.co/G0ZG3VV"><img src="https://i.ibb.co/G0ZG3VV/00697ed2-9d4d-4d3a-9804-e8b20591e27d.jpg" alt="00697ed2-9d4d-4d3a-9804-e8b20591e27d" border="0"></a>
+![IELTS Reading](https://i.ibb.co/G0ZG3VV/00697ed2-9d4d-4d3a-9804-e8b20591e27d.jpg)
 
 - **Practice Sites:**
   - [IELTS Online Reading Practice](https://www.ielts.org/usa/ielts-practice-test)
   - [British Council Reading Practice](https://learnenglish.britishcouncil.org/skills/reading)
-  - [IELTS IDP Reading Tests](https://www.ieltsidpindia.com/ielts-practice-tests [[❞]](https://www.ieltsidpindia.com/prepare/ielts-mock-tests)】
+  - [IELTS IDP Reading Tests](https://www.ieltsidpindia.com/ielts-practice-tests)
+  - [IELTS IDP Mock Tests](https://www.ieltsidpindia.com/prepare/ielts-mock-tests)
 
 - **Tips and Tricks:**
   - Skim the text before reading in detail.
@@ -67,14 +62,12 @@ This repository aims to provide you with the best study materials, tips, and tri
 
 ### Writing
 
-![IELTS Writing]
-
-<a href="https://ibb.co/q1sVsN3"><img src="https://i.ibb.co/q1sVsN3/f0cabd73-d017-48fe-a428-77a2f120db42.jpg" alt="f0cabd73-d017-48fe-a428-77a2f120db42" border="0"></a>
+![IELTS Writing](https://i.ibb.co/q1sVsN3/f0cabd73-d017-48fe-a428-77a2f120db42.jpg)
 
 - **Practice Sites:**
   - [IELTS Liz Writing Practice](https://ieltsliz.com/ielts-writing-task-1/)
   - [IELTS Advantage Writing Practice](https://www.ieltsadvantage.com/writing-task-1/)
-  - [IELTSMaterial Writing Tips](https://ieltsmaterial.com/ielts-writing-task-1-tips/ [[❞]](https://ieltsmaterial.com/ielts-practice-tests/)】
+  - [IELTSMaterial Writing Tips](https://ieltsmaterial.com/ielts-writing-task-1-tips/)
 
 - **Tips and Tricks:**
   - Plan your essay structure.
@@ -83,13 +76,12 @@ This repository aims to provide you with the best study materials, tips, and tri
 
 ### Speaking
 
-![IELTS Speaking]
+![IELTS Speaking](https://i.ibb.co/XpKdbsx/3c9045c6-3145-4568-b8e0-39b23f6bb94a.jpg)
 
-<a href="https://ibb.co/XpKdbsx"><img src="https://i.ibb.co/XpKdbsx/3c9045c6-3145-4568-b8e0-39b23f6bb94a.jpg" alt="3c9045c6-3145-4568-b8e0-39b23f6bb94a" border="0"></a>
 - **Practice Sites:**
   - [IELTS Speaking Practice](https://www.ielts-exam.net/ielts-speaking/)
   - [IELTS Liz Speaking Practice](https://ieltsliz.com/ielts-speaking/)
-  - [IELTSMaterial Speaking Guides](https://ieltsmaterial.com/ielts-speaking-guides/ [[❞]](https://ieltsmaterial.com/ielts-practice-tests/)】
+  - [IELTSMaterial Speaking Guides](https://ieltsmaterial.com/ielts-speaking-guides/)
 
 - **Tips and Tricks:**
   - Practice speaking on a variety of topics.
@@ -98,11 +90,9 @@ This repository aims to provide you with the best study materials, tips, and tri
 
 ## D-SAT Level 1 Preparation
 
-### Math
+### Math (Level 1)
 
-![D-SAT Math]
-
-<a href="https://ibb.co/bL8Hb9T"><img src="https://i.ibb.co/bL8Hb9T/68cfcdc5-5a73-4fa6-b6ed-f5c4e5e70908.jpg" alt="68cfcdc5-5a73-4fa6-b6ed-f5c4e5e70908" border="0"></a>
+![D-SAT Math](https://i.ibb.co/bL8Hb9T/68cfcdc5-5a73-4fa6-b6ed-f5c4e5e70908.jpg)
 
 - **Practice Sites:**
   - [Khan Academy SAT Practice](https://www.khanacademy.org/test-prep/sat)
@@ -113,7 +103,7 @@ This repository aims to provide you with the best study materials, tips, and tri
   - Practice problem-solving under timed conditions.
   - Review errors and understand the solutions.
 
-### Reading
+### Reading (Level 1)
 
 - **Practice Sites:**
   - [Khan Academy Reading Practice](https://www.khanacademy.org/test-prep/sat/sat-reading-writing-practice)
@@ -124,7 +114,7 @@ This repository aims to provide you with the best study materials, tips, and tri
   - Understand the main idea and author's purpose.
   - Answer questions based on evidence from the text.
 
-### Writing
+### Writing (Level 1)
 
 - **Practice Sites:**
   - [Khan Academy Writing Practice](https://www.khanacademy.org/test-prep/sat/sat-reading-writing-practice)
@@ -137,11 +127,9 @@ This repository aims to provide you with the best study materials, tips, and tri
 
 ## D-SAT Level 2 Preparation
 
-### Math
+### Math (Level 2)
 
-![D-SAT Math Level 2]
-
-<a href="https://ibb.co/F3jsjhQ"><img src="https://i.ibb.co/F3jsjhQ/681d18ec-2789-4d3a-8fd7-141ae8891714.jpg" alt="681d18ec-2789-4d3a-8fd7-141ae8891714" border="0"></a>
+![D-SAT Math Level 2](https://i.ibb.co/F3jsjhQ/681d18ec-2789-4d3a-8fd7-141ae8891714.jpg)
 
 - **Practice Sites:**
   - [Khan Academy SAT Math Level 2](https://www.khanacademy.org/test-prep/sat-math-2)
@@ -152,8 +140,7 @@ This repository aims to provide you with the best study materials, tips, and tri
   - Practice with challenging problems.
   - Use graphing calculators effectively.
 
-### Reading
-
+### Reading (Level 2)
 
 - **Practice Sites:**
   - [Khan Academy Advanced Reading Practice](https://www.khanacademy.org/test-prep/sat-advanced-reading)
@@ -164,7 +151,7 @@ This repository aims to provide you with the best study materials, tips, and tri
   - Practice critical reading and inference skills.
   - Manage your time effectively.
 
-### Writing
+### Writing (Level 2)
 
 - **Practice Sites:**
   - [Khan Academy Advanced Writing Practice](https://www.khanacademy.org/test-prep/sat-advanced-writing)
@@ -195,4 +182,10 @@ This repository aims to provide you with the best study materials, tips, and tri
 
 ## Contributing
 
-We welcome contributions to improve and expand this repository. Please fork this repo and contribute also dont forget to star this repo
+Contributions to improve and expand this repository are welcome. Fork the repo, make your changes, and open a pull request. If you find it useful, don't forget to star it.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+
+Copyright (c) 2026 Preshak Bhattarai
